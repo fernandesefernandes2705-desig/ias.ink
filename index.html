@@ -4,11 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ias.ink – Iasmin Machado | Especialista em Blackwork e Old School</title>
-<meta name="description" content="Portfólio de Iasmin Machado, tatuadora há 4 anos e especialista em blackwork e old school. Solicite seu orçamento pelo WhatsApp.">
+<meta name="description" content="Portfólio de Iasmin Machado, tatuadora e especialista em blackwork e old school. Solicite seu orçamento pelo WhatsApp.">
 <meta property="og:title" content="ias.ink – Iasmin Machado, tatuadora">
 <meta property="og:description" content="Blackwork e old school. Solicite seu orçamento pelo WhatsApp.">
 <meta property="og:image" content="images/t3.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%236b0f1a'/%3E%3Ctext x='32' y='45' font-size='40' text-anchor='middle' fill='%23f4ecdd' font-family='serif'%3Ei%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/favicon-192.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -63,7 +65,9 @@ nav .btn{padding:.55rem 1.1rem;font-size:.9rem;color:var(--white)}
 /* sobre */
 .sobre{background:var(--bege);color:#1c1214;padding:6rem 0}
 .sobre .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:4rem;align-items:center}
-.sobre img{border-radius:6px;aspect-ratio:4/5;object-fit:cover;object-position:50% 15%;width:100%;box-shadow:14px 14px 0 var(--bordo)}
+.sobre-media{position:relative;margin-bottom:3rem}
+.sobre-media .main{display:block;border-radius:6px;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;width:100%;box-shadow:14px 14px 0 var(--bordo)}
+.sobre-media .second{position:absolute;right:1.2rem;bottom:-2.8rem;width:44%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;border:5px solid var(--bege);box-shadow:0 10px 28px rgba(0,0,0,.35)}
 .sobre h2{color:var(--bordo)}
 .sobre p+p{margin-top:1rem}
 .sobre .facts{display:flex;gap:2.5rem;margin-top:2rem;flex-wrap:wrap}
@@ -78,8 +82,8 @@ nav .btn{padding:.55rem 1.1rem;font-size:.9rem;color:var(--white)}
 .item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .item:hover img{transform:scale(1.04)}
 .item span{position:absolute;left:.9rem;top:.9rem;background:rgba(10,7,8,.75);border:1px solid var(--bordo-2);color:var(--white);font-size:.85rem;padding:.2rem .75rem;border-radius:999px;font-family:var(--sans)}
-.cta-tile{grid-column:span 2;background:var(--bordo);border-radius:4px;padding:2rem;min-height:260px;display:flex;flex-direction:column;justify-content:space-between}
-.cta-tile h3{font-size:clamp(2.2rem,4.2vw,3.4rem)}
+.cta-tile{background:var(--bordo);border-radius:4px;aspect-ratio:4/5;padding:1.6rem;display:flex;flex-direction:column;justify-content:space-between}
+.cta-tile h3{font-size:clamp(1.9rem,3.2vw,2.8rem)}
 .cta-tile p{font-size:.98rem;margin:.6rem 0 1.2rem}
 
 /* serviços */
@@ -135,9 +139,11 @@ img,svg{max-width:100%}
   .portrait{order:-1;width:min(60%,250px);margin-bottom:1.2rem}
   .sobre,.trabalhos,.servicos,.processo,.contato{padding:4.5rem 0}
   .sobre .wrap{gap:3rem}
-  .sobre img{max-width:340px;box-shadow:10px 10px 0 var(--bordo)}
+  .sobre-media{max-width:360px;width:100%}
+  .sobre-media .main{box-shadow:10px 10px 0 var(--bordo)}
   .grid{grid-template-columns:repeat(2,1fr);gap:.7rem}
-  .cta-tile{padding:1.6rem;min-height:220px}
+  .item.feat,.cta-tile{grid-column:span 2}
+  .cta-tile{aspect-ratio:auto;min-height:220px;padding:1.6rem}
   .cards{grid-template-columns:1fr}
   .wpp span{display:none}
   .wpp{padding:.95rem}
@@ -150,7 +156,7 @@ img,svg{max-width:100%}
   .hero .actions{flex-direction:column;width:100%}
   .hero .actions .btn{justify-content:center;width:100%}
   .sobre .facts{gap:1.6rem}
-  .sobre img{max-width:100%}
+  .sobre-media{max-width:100%}
   .grid{gap:.5rem}
   .item span{left:.5rem;top:.5rem;font-size:.75rem;padding:.15rem .55rem}
   .card{padding:1.6rem}
@@ -196,13 +202,13 @@ img,svg{max-width:100%}
 
 <section class="sobre" id="sobre">
   <div class="wrap">
-    <img src="images/iasmin-sobre.jpg" alt="Iasmin Machado em atendimento no estúdio" loading="lazy">
+    <div class="sobre-media"><img class="main" src="images/iasmin-sobre.jpg" alt="Iasmin Machado preparando a máquina de tatuar" loading="lazy"><img class="second" src="images/iasmin-estudio.jpg" alt="Iasmin Machado no estúdio, de máscara e luvas pretas" loading="lazy"></div>
     <div>
       <h2>Sobre mim</h2>
-      <p>Prazer, eu sou a Iasmin. Tatuo há 4 anos e sou especialista em blackwork e old school, dois estilos em que o contraste e a leitura clara do desenho fazem toda a diferença. É nisso que eu me aprofundo e é onde entrego o meu melhor trabalho.</p>
+      <p>Prazer, eu sou a Iasmin. Tatuo há 6 meses e sou especialista em blackwork e old school, dois estilos em que o contraste e a leitura clara do desenho fazem toda a diferença. É nisso que eu me aprofundo e é onde entrego o meu melhor trabalho.</p>
       <p>Cada projeto começa numa conversa: entendo a sua ideia, adapto o desenho ao local do corpo e só então parto para a sessão. O resultado é uma tatuagem com a sua história, pensada para envelhecer bem.</p>
       <div class="facts">
-        <div><strong>4 anos</strong><span>de experiência</span></div>
+        <div><strong>6 meses</strong><span>de experiência</span></div>
         <div><strong>Especialista</strong><span>em blackwork e old school</span></div>
       </div>
     </div>
@@ -216,6 +222,7 @@ img,svg{max-width:100%}
       <p>Alguns dos meus trabalhos recentes. Toque em uma imagem para ampliar.</p>
     </div>
     <div class="grid">
+      <button class="item feat" data-src="images/t0.jpg"><img src="images/t0.jpg" alt="Tatuagem de dragão com flores de cerejeira e máscara no antebraço" loading="lazy"><span>Blackwork</span></button>
       <button class="item" data-src="images/t1.jpg"><img src="images/t1.jpg" alt="Tatuagem blackwork de figura demoníaca com chifres na panturrilha" loading="lazy"><span>Blackwork</span></button>
       <button class="item" data-src="images/t3.jpg"><img src="images/t3.jpg" alt="Tatuagem de caveira com serpente no antebraço" loading="lazy"><span>Old school</span></button>
       <button class="item" data-src="images/t5.jpg"><img src="images/t5.jpg" alt="Tatuagem de floresta com lua e raízes no antebraço" loading="lazy"><span>Blackwork</span></button>
